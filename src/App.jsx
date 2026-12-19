@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import './App.css'
 import axios from 'axios'
 
-const API_BASE_URL = 'http://127.0.0.1:8000/students'
+const API_BASE_URL = 'https://student-management-backend-ed2u.onrender.com/students'
 
 function App() {
   const [students, setStudents] = useState([])
